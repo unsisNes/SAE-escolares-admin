@@ -1,14 +1,17 @@
-import { createApp } from 'vue'
-import { createPinia } from 'pinia'
+import {createApp} from 'vue'
+import {createPinia} from 'pinia'
 import './style.css'
 import App from './App.vue'
 import PrimeVue from 'primevue/config'
 import Aura from '@primeuix/themes/aura';
 import axios from "axios";
 import router from "./router"
+import {Icon} from "@iconify/vue";
 
 
 const app = createApp(App)
+
+app.component('Icon', Icon);
 app.use(PrimeVue, {
     theme: {
         preset:Aura,
